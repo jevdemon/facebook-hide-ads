@@ -3,6 +3,7 @@
 // @match        https://www.facebook.com/*
 // @grant        none
 // @run-at       document-idle
+// @version      1.0
 // ==/UserScript==
 
 (() => {
