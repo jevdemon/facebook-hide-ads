@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Facebook: hide "Ad" posts
+// @version      1.0
 // @match        https://www.facebook.com/*
 // @grant        none
 // @run-at       document-idle
-// @version      1.0
 // ==/UserScript==
 
 (() => {
