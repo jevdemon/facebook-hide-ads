@@ -15,7 +15,7 @@ This script follows the `<use>` chain itself, reads the text at the end of it, a
 ## Install
 
 1. Install a userscript manager: [Violentmonkey](https://violentmonkey.github.io/) (tested) or Tampermonkey.
-2. Open **[facebook-hide-ads.user.js](https://github.com/jevdemon/facebook-hide-ads/raw/main/facebook-hide-ads.user.js)**. Your userscript manager will show an install page; click **Install** (Violentmonkey: **Confirm installation**).
+2. Open **[facebook-hide-ads.user.js](https://github.com/jevdemon/facebook-hide-ads/raw/main/facebook-hide-ads.user.js)**. Your userscript manager will show an install page; click **Install**.   
 3. Reload Facebook.
 
 **Manual install:** if the link opens as plain text instead of an install page, open your userscript manager's dashboard, create a new script, paste in the contents of `facebook-hide-ads.user.js`, and save.
