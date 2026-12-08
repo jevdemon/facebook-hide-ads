@@ -1,6 +1,6 @@
 # Facebook: hide "Ad" posts
 
-A small userscript that hides sponsored posts ("Ad" / "Sponsored") from the Facebook news feed.
+A small userscript that hides sponsored posts ("Ad" / "Sponsored") from the Facebook news feed. Note that I only use this on a desktop browser (Firefox).
 
 Tested December 2026 on Firefox with Violentmonkey 2.50.0.
 
