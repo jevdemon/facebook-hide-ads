@@ -2,7 +2,9 @@
 
 A small userscript that hides sponsored posts ("Ad" / "Sponsored") from the Facebook news feed. Note that I only use this on a desktop browser (Firefox).
 
-Tested December 2026 on Firefox with Violentmonkey 2.50.0.
+NOTE: Facebook changes how it marks ads from time to time. Version 2.0 checks three ways: the hidden label text the "Ad" span points to, the /ads/about/ link, and the old SVG method.
+
+Version 2.0 was tested December 13, 2026 on Firefox with Violentmonkey 2.50.0.
 
 ## Why a userscript and not a uBlock Origin filter?
 
